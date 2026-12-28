@@ -59,23 +59,23 @@ layers:
   - '&'
   - ''
   - PRINT SCREEN
-  - '1'
-  - '2'
-  - '3'
-  - '4'
+  - {t: '1', h: LEFT GUI}
+  - {t: '2', h: LEFT ALT}
+  - {t: '3', h: LCTRL}
+  - {t: '4', h: LEFT SHIFT}
   - '5'
   - '6'
-  - '7'
-  - '8'
-  - '9'
-  - '0'
+  - {t: '7', h: RIGHT SHIFT}
+  - {t: '8', h: RCTRL}
+  - {t: '9', h: RIGHT ALT}
+  - {t: '0', h: RIGHT GUI}
   - '|'
   - ''
-  - $
-  - '@'
+  - '&cmb_arrow'
+  - CAPS WORD
   - '#'
-  - LCTRL
-  - '~'
+  - '"'
+  - ''''
   - _
   - '{'
   - '}'
@@ -150,15 +150,15 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Mid CLK
+  - R CLK
+  - L CLK
+  - '&cmb_lte'
+  - '&cmb_gte'
+  - {t: '@', h: RIGHT SHIFT}
+  - {t: $, h: RCTRL}
+  - {t: ^, h: RIGHT ALT}
+  - {t: '|', h: RIGHT WIN}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -215,7 +215,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - BT CLR
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -271,18 +271,5 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [31, 32]
-  k: CAPS WORD
 - p: [38, 41]
   k: Mid CLK
-- p: [27, 28]
-  k: CAPSLOCK
-- p: [26, 27]
-  k: '&cmb_lte'
-  l: [BAS]
-- p: [32, 33]
-  k: '&cmb_gte'
-  l: [BAS]
-- p: [7, 8]
-  k: '&cmb_arrow'
-  l: [BAS]
